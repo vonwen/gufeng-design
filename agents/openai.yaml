@@ -1,0 +1,13 @@
+interface:
+  display_name: 三国游戏素材与章节工坊
+  short_description: 生成汉末三国画风的游戏界面、透明素材、人物、兵器、地图与原创章节
+  default_prompt: 用 $three-kingdoms-game-studio 生成汉末市集的商店和对话 UI，再配套绘制 NPC、兵器与地图。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
