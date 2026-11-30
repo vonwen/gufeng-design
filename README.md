@@ -99,8 +99,21 @@ git clone https://github.com/vonwen/gufeng-design.git ~/.codex/skills/three-king
 
 参考文档中的项目路径用于说明原项目的接入方式，不是此仓库包含的游戏源码。独立项目应替换为自己的路径、数据与剧情。
 
-## 开放分享与许可
+## 公开分享与使用许可
 
-由 [vonwen](https://github.com/vonwen) 公开分享。欢迎使用、修改、交流经验，也欢迎通过 Issue 和 Pull Request 改进工作流。
+由 [vonwen](https://github.com/vonwen) 公开分享，采用 **[Gufeng Design Skill 公开使用许可 v1.0](LICENSE)**。这是附带使用限制的公开授权，不是 MIT 或 OSI 认可的开源许可。
 
-Skill 指令、参考文档与配置采用 [MIT License](LICENSE)，允许使用、修改与再分发，并须保留许可声明。展示图片、视频及图形资产的说明见 [素材声明](ASSETS.md)，不自动适用文档的 MIT 许可。
+| 使用方式 | 是否允许 |
+| --- | --- |
+| 个人学习、修改，企业内部使用 | 免费允许 |
+| 用 Skill 制作商业游戏、图片或客户作品 | 免费允许，无须仅因使用 Skill 为成品署名或开源 |
+| 免费转载、Fork 或分享修改版 | 允许，须保留作者、来源及许可，注明修改 |
+| 售卖 Skill、付费课程附赠、打包到付费资源库 | 须事先取得作者书面授权 |
+| 以 Skill 为核心提供收费调用、订阅或白标服务 | 须事先取得作者书面授权 |
+| 删除来源、冒充原创或官方版本 | 不允许 |
+
+上述为摘要，具体以 [LICENSE](LICENSE) 为准。展示图片、视频和图形资产按 [素材声明](ASSETS.md) 处理，不随 Skill 授权用于其他项目。
+
+**历史授权说明：** [v1.0.0](https://github.com/vonwen/gufeng-design/tree/v1.0.0) 已按 MIT 发布的文档与配置仍保留其 MIT 授权；本次调整不撤回旧版已授予的权利。原许可见 [LICENSE-MIT-LEGACY](LICENSE-MIT-LEGACY)。新版本自 2026-11-30 起采用上述自定义许可。
+
+欢迎通过 Issue 和 Pull Request 交流改进。商业再分发或付费集成请先通过 [Issue](https://github.com/vonwen/gufeng-design/issues) 联系作者。

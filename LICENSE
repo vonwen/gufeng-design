@@ -1,21 +1,43 @@
-MIT License
-
+Gufeng Design Skill 公开使用许可 v1.0
 Copyright (c) 2026 vonwen
+生效日期：2026-11-30
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+本许可是自定义的附条件公开使用许可，不是 MIT 许可，也不是 OSI 认可的开源许可。中文文本为本许可的解释依据。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+一、适用范围
+本许可适用于本版本中的 SKILL.md、references/ 下的文档、agents/ 下的配置、README.md 及其他未单独标注许可的文本。图片、视频及图形资产按 ASSETS.md 处理。第三方材料如有独立许可，遵循其原许可。本许可仅授予许可方有权授予的权利，不限制依法无需许可即可进行的使用。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+二、允许的使用
+在遵守本许可的前提下，个人和组织均可免费：
+1. 下载、安装、阅读、运行本 Skill，并为自身需求修改。
+2. 将本 Skill 用于个人项目、企业内部工作、客户委托及商业创作。
+3. 使用本 Skill 创作并销售自己的游戏、图片、界面、视频及其他成果。
+4. 免费分享本 Skill 的原版或修改版，包括公开 Fork；分享时须满足第三条。
+
+三、署名与免费再分发
+分享原版、修改版或实质性摘录时，须随附本许可，保留原作者 vonwen 的版权声明，并在 README 或同等显著位置标注来源 https://github.com/vonwen/gufeng-design 。修改版还须说明做过修改，不得暗示为作者官方发布或背书。
+修改、翻译、重命名或改变文件格式不免除上述义务。对于仍包含本项目受保护内容的分发版本，不得移除这些限制，也不得对原项目内容另行授予更宽的权利。独立原创内容的权利仍归其权利人。
+
+四、须另行取得授权的使用
+未经作者事先书面授权，不得：
+1. 出售本 Skill 原版、修改版、翻译版或其中实质性内容，或收取获取、下载、解锁这些内容的费用。
+2. 将上述内容作为付费素材包、付费课程资料、会员资源、付费 Skill 库或其他付费产品的组成部分提供；即使标称“赠品”，也适用此条。
+3. 向第三方提供以本 Skill 为核心的收费在线调用、订阅访问、托管接口或白标服务。
+4. 移除作者和来源信息，将本 Skill 或其修改版冒充为自己独立创作的作品，或误导他人认为获作者认可。
+
+对制作方法的一般介绍、附来源的合理评论和链接推荐，不因内容所在渠道收费而自动触发第 2 项；但不得借此交付本 Skill 的实质性内容。
+为客户交付使用本 Skill 创作的作品，或在收费游戏、设计服务中使用其生成成果，不属于销售本 Skill。向客户交付 Skill 本身则须遵守本条。
+
+五、生成成果与素材
+本许可不要求仅因使用本 Skill 而对生成成果开源、免费提供或在作品中署名。生成成果若包含本 Skill 文本或仓库素材的实质性复制，仍须遵守对应许可。生成服务条款、第三方权利及生成成果可否获得版权保护，不由本许可决定。
+
+六、历史版本
+v1.0.0（提交 9ca978cd2d9870211e6ed037f0cb18a940627399）中的 Skill 文档与配置已按 MIT 发布。对于该版本及此前已按 MIT 授权的内容，原有 MIT 授权继续有效，不因本许可而撤回或缩减。
+本许可用于本次变更后发布的版本及新增、修改内容，不追溯限制旧版 MIT 已授予的权利。历史 MIT 文本见 LICENSE-MIT-LEGACY；旧版展示素材本就不在 MIT 范围内。
+
+七、终止与责任
+超出授权范围的使用不受本许可保护。违反本许可时，本许可项下的授权终止；恢复授权须取得作者书面确认。本条不撤销第六条所述历史 MIT 授权。
+在适用法律允许范围内，本项目按“现状”提供，不保证适销性、特定用途适用性、无侵权或生成结果质量；作者不对使用本项目造成的损失承担责任。
+
+八、联系与单独授权
+商业再分发、付费集成及其他超出本许可范围的合作，请通过 https://github.com/vonwen/gufeng-design/issues 联系作者。请勿在公开 Issue 中提供商业秘密或凭据。仅在获得作者明确书面许可后，方可开展相应受限使用。
